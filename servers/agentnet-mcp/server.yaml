@@ -1,0 +1,16 @@
+name: agentnet-mcp
+image: mcp/agentnet-mcp
+type: server
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - procurement
+    - invoices
+about:
+  title: AgentNet
+  description: Search business services, draft sourcing requests and review invoice extraction terms locally. No uploads or payments.
+  icon: https://raw.githubusercontent.com/ValoremFoundation/agentnet-mcp/c878d86f6000c5c7c5a5d41b03b0046136bc5b2e/icon.png
+source:
+  project: https://github.com/ValoremFoundation/agentnet-mcp
+  commit: c878d86f6000c5c7c5a5d41b03b0046136bc5b2e
