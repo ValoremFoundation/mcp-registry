@@ -1,0 +1,20 @@
+name: advalorem-starknet
+image: mcp/advalorem-starknet
+type: server
+meta:
+  category: finance
+  tags:
+    - finance
+    - starknet
+    - defi
+    - staking
+    - bitcoin
+    - perps
+about:
+  title: AdValorem Starknet
+  description: Zero-dependency Starknet Mainnet MCP server (v2.2.0, 13 tools) for 2.00% STRK and BTC staking/delegation pools, live validator/delegator leaderboard, Hyperliquid perps funding scanner, AVNU Paymaster swap quotes, AgentNet ledger, and Civic RWA/UBI vaults.
+  icon: https://raw.githubusercontent.com/ValoremFoundation/advalorem-starknet-civic/149befc07e6c4baa4f715b23c2ec7b9f6921db10/web/assets/advalorem-validator-logo.png
+source:
+  project: https://github.com/ValoremFoundation/advalorem-starknet-civic
+  branch: main
+  commit: 96885292a8e6e4df316970f902717b83ad491395
